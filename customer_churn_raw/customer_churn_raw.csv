@@ -1,0 +1,41 @@
+customer_id,tenure_months,monthly_charges,total_charges,contract_type,payment_method,support_tickets,is_senior,canceled_service,churn
+C0001,3,29.85,89.55,Month-to-month,Electronic check,3,0,1,1
+C0002,14,56.95,797.30,One year,Credit card,1,0,0,0
+C0003,2,53.85,107.70,Month-to-month,Electronic check,4,0,1,1
+C0004,45,42.30,1903.50,Two year,Bank transfer,0,0,0,0
+C0005,7,70.70,494.90,Month-to-month,Electronic check,5,1,1,1
+C0006,62,89.10,5524.20,Two year,Credit card,0,0,0,0
+C0007,9,68.40,615.60,Month-to-month,Mailed check,2,1,1,1
+C0008,31,49.20,1525.20,One year,Bank transfer,1,0,0,0
+C0009,1,20.50,20.50,Month-to-month,Electronic check,3,0,1,1
+C0010,22,44.75,984.50,One year,Credit card,1,0,0,0
+C0011,5,80.25,401.25,Month-to-month,Electronic check,4,1,1,1
+C0012,55,61.00,3355.00,Two year,Bank transfer,0,0,0,0
+C0013,18,75.35,1356.30,Month-to-month,Electronic check,2,0,1,1
+C0014,37,53.45,1977.65,One year,Credit card,1,0,0,0
+C0015,4,90.10,360.40,Month-to-month,Electronic check,5,1,1,1
+C0016,72,66.30,4773.60,Two year,Credit card,0,0,0,0
+C0017,11,59.80,657.80,Month-to-month,Mailed check,3,0,1,1
+C0018,28,47.65,1334.20,One year,Bank transfer,1,0,0,0
+C0019,8,82.40,659.20,Month-to-month,Electronic check,4,1,1,1
+C0020,48,58.15,2791.20,Two year,Credit card,0,0,0,0
+C0021,15,73.20,1098.00,Month-to-month,Electronic check,2,1,1,1
+C0022,64,69.95,4476.80,Two year,Bank transfer,0,0,0,0
+C0023,6,64.50,387.00,Month-to-month,Electronic check,3,0,1,1
+C0024,34,51.10,1737.40,One year,Credit card,1,0,0,0
+C0025,10,78.60,786.00,Month-to-month,Mailed check,2,1,1,1
+C0026,40,55.40,2216.00,One year,Bank transfer,1,0,0,0
+C0027,13,84.70,1101.10,Month-to-month,Electronic check,4,1,1,1
+C0028,58,63.80,3700.40,Two year,Credit card,0,0,0,0
+C0029,19,71.35,1355.65,Month-to-month,Electronic check,3,0,1,1
+C0030,50,57.25,2862.50,Two year,Bank transfer,0,0,0,0
+C0031,24,62.10,1490.40,One year,Credit card,1,0,0,0
+C0032,2,91.00,182.00,Month-to-month,Electronic check,5,1,1,1
+C0033,67,74.20,4971.40,Two year,Credit card,0,0,0,0
+C0034,16,77.80,1244.80,Month-to-month,Electronic check,3,0,1,1
+C0035,43,46.60,2003.80,One year,Bank transfer,1,0,0,0
+C0036,12,88.95,1067.40,Month-to-month,Electronic check,4,1,1,1
+C0037,69,65.40,4512.60,Two year,Credit card,0,0,0,0
+C0038,27,48.95,1321.65,One year,Bank transfer,1,0,0,0
+C0039,3,85.35,256.05,Month-to-month,Electronic check,5,1,1,1
+C0040,52,59.75,3107.00,Two year,Credit card,0,0,0,0

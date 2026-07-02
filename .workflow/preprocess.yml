@@ -1,0 +1,3 @@
+name: preprocess
+
+note: "Mirror dari .github/workflows/preprocess.yml untuk memenuhi struktur tertulis kriteria. GitHub Actions menggunakan file di .github/workflows."
